@@ -1,0 +1,4 @@
+- Modify updateAvailableTimeSlots to generate default time slots always (9:00 AM to 5:00 PM in 30-min intervals)
+- Add isTimeWithinDoctorHours method for validation
+- Update validateForm to include time validation check
+- Test the changes: verify time slots display for all days, and validation prevents booking outside doctor's hours
